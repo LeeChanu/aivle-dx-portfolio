@@ -15,7 +15,7 @@
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | **대표 ①** | 5차 | **공공 승강기 이상 징후 조치 추적 API** | 배포·네트워크, **설계서(IDD) 단독** | EC2→AWS 서버리스 전환, 자동 계약 검증 **41/41 PASS (0 FAIL)**, 장애 시 **98.8%** 무중단 실측 | [05_elevator_serverless](./05_elevator_serverless) |
 | **대표 ②** | 6차 | **ColdGuard 의약품 콜드체인 자동 격리** | 아이디어 제안, 설계·로그 분석 | AWS 비동기 서버리스(SNS·SQS/DLQ), 식약처 18종 실데이터 검증, 월 비용 **90.24% 절감** 산출 | [06_coldguard_serverless](./06_coldguard_serverless) |
-| **대표 ③** | 7차 | **Agentic AI 자율운영 스마트 빌딩 플랫폼** | DX 1반 2조 · 기획·설계 | 핵심 5종 공개 · RFP 분석(22건 Q&A), IT 사업 제안서, **139개 업무 WBS**, **목업 v21 스토리보드(16화면)**, 최종 발표자료 PDF(프로세스 포함) | [07_smart_building_dx](./07_smart_building_dx) |
+| **대표 ③** | 7차 | **Agentic AI 자율운영 스마트 빌딩 플랫폼** | **기술·아키텍처** | 핵심 5종 공개 · RFP 분석(22건 Q&A), IT 사업 제안서, **139개 업무 WBS**, **목업 v21 스토리보드(16화면)**, 최종 발표자료 PDF(프로세스 포함) | [07_smart_building_dx](./07_smart_building_dx) |
 | 보조 | 3차 | AI 개인비서 ‘에이블’ | **PM** | 요약·추출 모듈과 메일 발송 **승인 게이트 분리**로 오발송 차단 (3일 배포 완료) | [03_able_ai_assistant](./03_able_ai_assistant) |
 | 보조 | 4차 | RAG 학습 도우미 ‘쿠키선배’ | 서기 · RAG 구축 | 60쪽 백서 작성, 공식 자료 우선·`[재학생 경험]` 분리 및 부록 색인 제외 입력 통제 | [04_cookie_rag_assistant](./04_cookie_rag_assistant) |
 | 보조 | 1차 | 서초·양천 공공데이터 주차 입지 분석 | **PM** | 08~16시 분리 및 **주차면당 단속 건수** 지표 재설계로 서초동(116,777건/152면) 도출 | [01_parking_analysis](./01_parking_analysis) |
